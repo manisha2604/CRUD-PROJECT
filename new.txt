@@ -1,0 +1,72 @@
+what is program??
+ it is a set of instruction given to a system to perform
+specific task ,
+
+
+here system can be anything that having ,some hardware,and 
+software components and also having a processing unit.
+
+
+we can write our set of instruction(programs) with the 
+help of programming lang.
+
+what is Software/Application?
+it is a set of related programs  , which are kept in a special 
+software folder , and having  
+1) proper interface 
+2) proper i/o unit(input output) unit
+3) properly documented.
+
+classification of software
+
+1)system software : to control the resources of system we use 
+system software,
+
+resources :
+    1) I/O (input,output)
+    2) memory (ram,hardisk...)
+    3)cpu 
+     etc...  eg: windows,android,linux..
+
+2)application software.
+ it is for the specific application,
+ex: msoffice,google chrome,window media player.
+
+
+
+
+
+
+
+
+
+
+
+___________________________________________
+
+
+high level lang 
+
+
+
+low level lang:
+
+binary lang --> 01010100101001001010101
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
